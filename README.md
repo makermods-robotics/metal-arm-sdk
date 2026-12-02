@@ -4,6 +4,8 @@ Python SDK and command-line tool for the Metal Arm: six Damiao joints and a grip
 CAN from Linux, macOS or Windows. The [`maker-arm`](https://github.com/makermods-robotics/maker-arm-sdk) SDK drives the Maker Arm with the same
 API and the same commands.
 
+[Metal Arm](https://www.makermods.ai/metal-arm) · [Buy Metal Arm](https://www.makermods.ai/metal-arm-buy) · [SDK docs](docs/) · [MakerMods Lab](https://github.com/makermods-robotics/makermodslab) · [Discord](https://discord.gg/HpXj3ynhhF)
+
 ## Install
 
 ```bash
